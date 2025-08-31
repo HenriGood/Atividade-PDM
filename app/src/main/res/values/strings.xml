@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Pizza</string>
+    <string name="txt_nome">Nome:</string>
+    <string name="txt_endereco">Endereço:</string>
+    <string name="txt_sabor">Sabor:</string>
+    <string name="txt_tamanhoo">Tamanho:</string>
+    <string name="txt_pequena">Pequena</string>
+    <string name="txt_media">Media</string>
+    <string name="txt_grande">Grande</string>
+    <string name="txt_refrigerante">Refrigerante 2L</string>
+    <string name="txt_avaliacao">Avaliação do último pedido</string>
+    <string name="txt_pedir">PEDIR</string>
+    <string name="txt_dadosdocliente">Dados do Cliente</string>
+    <string name="txt_valor">Valor Total:</string>
+    <string name="txt_produtos">Produtos:</string>
+
+
+    <string-array name="lista_sabores">
+        <item>Calabresa</item>
+        <item>Frango</item>
+        <item>Quatro Queijos</item>
+        <item>Portuguesa</item>
+        <item>Bacon</item>
+    </string-array>
+</resources>
